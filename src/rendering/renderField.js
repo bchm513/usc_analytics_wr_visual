@@ -80,7 +80,7 @@ export function renderLegend(svg, activePositions) {
 
   legG.append('text')
     .attr('x', legendX).attr('y', legendY)
-    .attr('fill', '#e2e8f0').attr('font-size', '1.5').attr('font-weight', 'bold')
+    .attr('fill', '#990000').attr('font-size', '1.5').attr('font-weight', 'bold').attr('class', 'USC-theme')
     .text('Positions')
 
   activePositions.forEach((pos, i) => {

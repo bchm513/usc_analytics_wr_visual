@@ -27,7 +27,7 @@ export function renderHeatmap(g, targets) {
 
   const targetScale = d3.scaleLinear()
     .domain([0, targetMax * 0.3, targetMax * 0.7, targetMax])
-    .range(['transparent', 'rgba(255,100,0,0.35)', 'rgba(200,0,0,0.6)', 'rgba(153,0,0,0.85)'])
+    .range(['transparent', 'rgba(255,100,0,0.25)', 'rgba(200,0,0,0.4)', 'rgba(153,0,0,0.6)'])
 
   const heatG = g.append('g').attr('class', 'heatmap').style('opacity', 0)
 

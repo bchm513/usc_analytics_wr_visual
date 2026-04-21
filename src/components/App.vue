@@ -309,6 +309,7 @@ watch(
               <div v-for="(desc, name) in ROUTE_DEFS" :key="name" class="route-def-row">
                 <strong>{{ name }}</strong> — {{ desc }}
               </div>
+              <p class="mt-2 text-secondary" style="font-size:0.75rem;">Visualizations reflect actual on-field player tracking data; player paths may deviate from textbook playbook designs based on defensive coverage and real-time adjustments.</p>
             </div>
           </div>
         </transition>
@@ -324,9 +325,6 @@ watch(
               <div class="route-def-row"><strong>LWR / RWR</strong> — Wide Left / Wide Right. Split out near the sideline.</div>
               <div class="route-def-row"><strong>SLWR / SRWR</strong> — Slot Left / Slot Right. Between the line and the wide receiver.</div>
               <div class="route-def-row"><strong>SLiWR / SLoWR / SRiWR / SRoWR</strong> — Inner/Outer slot variants.</div>
-              <div class="route-def-row"><strong>TE-L / TE-R</strong> — Tight End aligned left or right of the line.</div>
-              <div class="route-def-row"><strong>HB / HB-L / HB-R</strong> — Halfback.</div>
-              <div class="route-def-row"><strong>FB / FB-L / FB-R</strong> — Fullback.</div>
               <p class="mt-2 text-secondary" style="font-size:0.75rem;">Only positions with sufficient route data are shown.</p>
             </div>
           </div>
