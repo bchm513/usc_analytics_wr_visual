@@ -1,0 +1,22 @@
+src/
+├── RouteLytics.vue              ← root component, now ~thin wiring only
+├── constants/
+│   ├── teams.js                 ← TEAM_MAP, getTeamDisplayName
+│   ├── routes.js                ← ROUTE_DEFS, ROUTE_SHAPES, ROUTE_CUT_STYLE
+│   └── field.js                 ← POSITIONS, POS_START_X, MIN_SAMPLE, PIE_COLORS, layout numbers
+├── utils/
+│   ├── classify.js              ← classifyPosition()
+│   ├── geometry.js              ← toScreen, buildSvgPath, hashCode, animatePath
+│   ├── curves.js                ← mulberry32, catmullRomSpline, generateRouteCurve, generateCompositeCurve
+│   └── helpers.js               ← debounce, all popout chart math, pieSlices
+├── composables/
+│   ├── useData.js               ← loadData(), rawData/teams/allYears refs (shared singletons)
+│   ├── useFilters.js            ← filters, scenarioData, stats, sortedTeams
+│   ├── usePositionAnalysis.js   ← positionAnalysis, rankedPositions, emptyPositions
+│   ├── useHeatmap.js            ← heatmapTargets, hasStrikeCorridor, computeThrowHeatmap
+│   └── usePopout.js             ← popout ref, closePopout, buildPopoutData
+└── rendering/
+    ├── renderField.js           ← SVG scaffold, yard lines, legend
+    ├── renderHeatmap.js         ← two-layer KDE rect drawing
+    ├── renderRoutes.js          ← LOS markers, composite routes, background routes (chunked RAF)
+    └── renderChart.js           ← orchestrator — calls all renderers in the right order
